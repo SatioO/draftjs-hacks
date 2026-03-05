@@ -10,7 +10,7 @@
     "draft-js-image-plugin": "2.0.6",
     "draft-js-plugins-editor": "2.1.1",
     "html-to-draftjs": "1.4.0",
-    "immutable": "3.8.2",
+    "immutable": "4.3.8",
     "material-ui": "0.20.2",
     "react": "16.8.0",
     "react-dom": "16.8.0"
